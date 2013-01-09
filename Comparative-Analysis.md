@@ -6,3 +6,5 @@ c.	Select plot.
 d.	Refer fig 1.
 
 Fig: 1
+
+<img src="Users/mathangi/Desktop/comparator.pictClipping />
