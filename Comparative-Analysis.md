@@ -5,6 +5,6 @@ b.	Choose the project.<br>
 c.	Select plot.<br>
 d.	Refer fig 1.<br>
 
-<img src="/Users/mathangi/Desktop/CA.png/>
+[[/Users/athangi/Desktop/CA.png]]
 
 Fig: 1
