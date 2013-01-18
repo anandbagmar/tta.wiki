@@ -5,5 +5,7 @@ On the consumer front, TTA consumes xUnit / *other format test run data from acr
 On the view front, based on your filter criteria, TTA displays graphical reports of the Test Trends for you. 
 //For example: A QA Manager can know the relative health of all his projects without having to collate the data manually. 
 
-Click on any of the following links to view more details:
-1. <a href="https://github.com/anandbagmar/tta/wiki/Comparative-Analysis"> Comparative Analysis
+Contents:<br>
+1. <a href="https://github.com/anandbagmar/tta/wiki/Comparative-Analysis"> Comparative Analysis </a>- View percentage of tests passed for the sub-projects of a particular project and compare them.<br>
+2. <a href="https://github.com/anandbagmar/tta/wiki/Pyramid-View">Pyramid View</a> - Test pyramid shows the % of different test types run.<br>
+3. <a href="https://github.com/anandbagmar/tta/wiki/Upload-Data">Upload Data</a> - To view graphs and other analysis results, the data required is entered through this page. This form is used to manually enter the details and logs for tests that have to be uploaded onto TTA.<br>
