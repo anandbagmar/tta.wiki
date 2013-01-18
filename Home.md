@@ -8,4 +8,6 @@ On the view front, based on your filter criteria, TTA displays graphical reports
 Contents:<br>
 1. <a href="https://github.com/anandbagmar/tta/wiki/Comparative-Analysis"> Comparative Analysis </a>- View percentage of tests passed for the sub-projects of a particular project and compare them.<br>
 2. <a href="https://github.com/anandbagmar/tta/wiki/Pyramid-View">Pyramid View</a> - Test pyramid shows the % of different test types run.<br>
-3. <a href="https://github.com/anandbagmar/tta/wiki/Upload-Data">Upload Data</a> - To view graphs and other analysis results, the data required is entered through this page. This form is used to manually enter the details and logs for tests that have to be uploaded onto TTA.<br>
+3. <a href="https://github.com/anandbagmar/tta/wiki/Upload-Data">Upload Data</a> - To upload test data (log files) manually<br>
+4. <a href="https://github.com/anandbagmar/tta/wiki/TTA-Server-Installation-Steps"> TTA Server Installation Steps</a> - To setup a separate TTA server for your project<br>
+5. <a href=" https://github.com/anandbagmar/tta/wiki/Steps-to-Use-TTA-Central-Server"> Steps to use TTA Server</a> - How to use our available TTA server<br>
