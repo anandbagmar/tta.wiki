@@ -10,5 +10,5 @@ Contents:<br>
 2. <a href="https://github.com/anandbagmar/tta/wiki/Pyramid-View">Pyramid View</a> - Test pyramid shows the % of different test types run.<br>
 3. <a href="https://github.com/anandbagmar/tta/wiki/Upload-Data">Upload Data</a> - To upload test data (log files) manually<br>
 4. <a href="https://github.com/anandbagmar/tta/wiki/TTA-Server-Installation-Steps"> TTA Server Installation Steps</a> - To setup a separate TTA server for your project<br>
-5. <a href=" https://github.com/anandbagmar/tta/wiki/Steps-to-Use-TTA-Central-Server"> Steps to use TTA Server</a> - How to use our available TTA server<br>
+5. <a href="https://github.com/anandbagmar/tta/wiki/Steps-to-Use-TTA-Central-Server"> Steps to use TTA Server</a> - How to use our available TTA server<br>
 6. <a href="https://github.com/anandbagmar/tta/wiki/Limitations-and-Assumptions">Limitations And Assumptions</a>
