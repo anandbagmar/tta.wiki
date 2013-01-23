@@ -3,8 +3,4 @@ Use: To view graphs and other analysis results, the data required is entered thr
 a.	Enter all the data asked in the form corresponding to the files, which you want to upload.
 b.	Choose to file that has to be uploaded in a .zip format.
 c.	Submit it and if the project is saved successfully, then a message is shown.
-d.	Refer fig 1,2.
 
-Fig: 1
-
-Fig: 2
