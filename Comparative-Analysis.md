@@ -5,6 +5,3 @@ b.	Choose the project.<br>
 c.	Select plot.<br>
 d.	Refer fig 1.<br>
 
-[/images/Comparative.png]
-
-Fig: 1
