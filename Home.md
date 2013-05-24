@@ -11,6 +11,7 @@ On the view front, based on your filter criteria, TTA displays graphical reports
 #### <a href="https://github.com/anandbagmar/tta/wiki/Limitations-and-Assumptions">Limitations And Assumptions</a>
 
 ## Features
-#### <a href="https://github.com/anandbagmar/tta/wiki/Comparative-Analysis"> Comparative Analysis </a>- View percentage of tests passed for the sub-projects of a particular project and compare them.<br>
-#### <a href="https://github.com/anandbagmar/tta/wiki/Pyramid-View">Pyramid View</a> - Test pyramid shows the % of different test types run.<br>
-#### <a href="https://github.com/anandbagmar/tta/wiki/Upload-Data">Upload Data</a> - To upload test data (log files) manually<br>
+#### [[Comparative Analysis]] - View percentage of tests passed for the sub-projects of a particular project and compare them.
+#### <a href="https://github.com/anandbagmar/tta/wiki/Pyramid-View">Pyramid View</a> - Test pyramid shows the % of different test types run.
+#### [[Failure Analysis]]
+#### [[Upload Data]] - To upload test data (log files) manually
