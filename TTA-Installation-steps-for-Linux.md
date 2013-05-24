@@ -1,3 +1,5 @@
+* Tried on Ubuntu 13.04(VM)
+
 1. Install ruby 1.9.3:
  * [Ruby 1.9.3](http://pkgs.org/ubuntu-13.04/ubuntu-universe-i386/ruby1.9.3_1.9.3.194-8.1ubuntu1_all.deb.html)
 2. Install mysql 5.5.28 start the server
