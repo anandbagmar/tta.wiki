@@ -1,3 +1,7 @@
+[[TTA Installations steps for Mac OS]]
+
+[[TTA Installation steps for Ubuntu 13.04(VM)]]
+
 1.	Install ruby 1.9.3 and Rails 3.2.9.
 2.	Install MySQL 5.5.28 and start the server.
 3.	Get the TTA code from github by executing the following command from the folder of your choice.
