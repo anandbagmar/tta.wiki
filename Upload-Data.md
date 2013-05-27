@@ -4,3 +4,5 @@ a.	Enter all the data asked in the form corresponding to the files, which you wa
 b.	Choose to file that has to be uploaded in a .zip format.
 c.	Submit it and if the project is saved successfully, then a message is shown.
 
+**NOTE:- Logs will be stored under 'PROJECT_LOGS' directory parallel to tta directory**
+
