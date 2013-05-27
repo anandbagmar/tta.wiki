@@ -16,8 +16,7 @@
  * Install git client:
    * _sudo apt-get install git-core_ [Details](http://docs.oseems.com/general/operatingsystem/ubuntu/install-git-client)
 4. Get the TTA code from github by following below process:
-  * [Generate SSH Keys](https://help.github.com/articles/generating-ssh-keys)
-  * _git clone git@github:anandbagmar/tta.git_
+  * _git clone https://github.com/anandbagmar/tta.git_
   * _cd tta_
   * _sudo apt-get install bundler_
   * _bundle install_
