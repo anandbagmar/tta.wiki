@@ -6,8 +6,8 @@
  * [Mysql](https://help.ubuntu.com/13.04/serverguide/mysql.html)
 3. Resolve dependancies:
  * mysql dependancies:
-   * _gem install mysql2_
    * _sudo apt-get install libmysqlclient-dev_
+   * _gem install mysql2_
  * Nokogiri requirements:
    * _sudo apt-get install libxslt-dev libxml2-dev_
    * _sudo gem install nokogiri_
