@@ -9,3 +9,6 @@
      * 	You choose an end date greater than the start date.
 3. To view the test pyramid
      * 	You don’t have two sub-projects of the same name.
+4. If error message not displayed in expected format
+     *  This may be because of extra quotes in the error message . We have fixed this in the parser, however     to clean up the old data , run the following query once against your TTA database ->
+`update test_case_records SET error_msg = replace(error_msg,'\"' ,'\'') where error_msg <> "";`
