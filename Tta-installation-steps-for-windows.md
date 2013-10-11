@@ -14,9 +14,7 @@
 
 - Follow the instruction on "https://github.com/oneclick/rubyinstaller/wiki/Development-Kit" for devkit
 
-- Remove unwanted gem ( jasmine-headless-webkit , libv8 , rubyracer , cukeforker , cukeforker-webdriver ) from Gemfile and GemFile.lock . Also modify rake file to remove parallel_run_task and delete the    
-
-  require statement which uses cukeforker 
+- Remove unwanted gem ( jasmine-headless-webkit , libv8 , rubyracer , cukeforker , cukeforker-webdriver ) from Gemfile and GemFile.lock . Also modify rake file to remove parallel_run_task and delete the require statement which uses cukeforker 
 
 - Install MySql using the following
 
