@@ -20,9 +20,12 @@
   * _cd tta_
   * _sudo apt-get install bundler_
   * _bundle install_
-5. Start rails server:
+5.Create and migrate database
+  * rake db:drop db:create db:migrate
+  * (OR) rake db:recreate [which will also create sample data in the database]
+6. Start rails server:
   * _rails s_
-6. Test setup:
+7. Test setup:
   * Open a new browser and visit _localhost:3000_
 
 
