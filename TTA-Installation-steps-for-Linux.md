@@ -20,7 +20,7 @@
   * _cd tta_
   * _sudo apt-get install bundler_
   * _bundle install_
-5.Create and migrate database
+5. Create and migrate database
   * rake db:drop db:create db:migrate
   * (OR) rake db:recreate [which will also create sample data in the database]
 6. Start rails server:
