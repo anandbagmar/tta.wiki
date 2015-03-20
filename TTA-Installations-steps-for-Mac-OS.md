@@ -8,4 +8,4 @@
 7. To setup the database,for test environment use: 'RAILS_ENV=test rake db:create db:setup db:migrate'
 8. To start TTA in test mode use: 'RAILS_ENV=test rails s'
 9. To run the specs use: 'rake spec'
-10.Write rake task to upload logs and hit the server with the given static IP.
+10. Write rake task to upload logs and hit the server with the given static IP.
